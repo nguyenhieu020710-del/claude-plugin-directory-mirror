@@ -10214,17 +10214,6 @@
       "manifest_name": "ae2d2fbb-f8a5-43ce-8c33-ac46369cbe0f"
     },
     {
-      "name": "",
-      "description": "Detects and removes AI slop from Russian-language text: bureaucratese, LLM clich\u00e9s and dead patterns, checked against ~100 dated markers.",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/beaverbeard/slopotron.git",
-        "sha": "122d38545c7e415844e9cf39dc4350455ad8cf18"
-      },
-      "displayName": "\u0421\u043b\u043e\u043f\u043e\u0442\u0440\u043e\u043d",
-      "manifest_name": "8e086fb9-bfa3-4f85-ac42-7a321a2724df"
-    },
-    {
       "name": "flybest-hotels-ai-travel-booking",
       "description": "Search and book hotels for your trip. Compare live public and travel advisor rates at luxury hotels, with totals, cancellation terms and Advisor Exclusive Benefits such as breakfast for two or a hotel credit. Free to use.",
       "source": {
